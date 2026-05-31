@@ -1,0 +1,9 @@
+CREATE TABLE newsletter(
+
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    email VARCHAR(150),
+
+    date_inscription TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+);
